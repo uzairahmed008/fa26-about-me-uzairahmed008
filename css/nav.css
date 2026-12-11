@@ -3,20 +3,10 @@ html {
     scroll-behavior: smooth;
 }
 
-/* 
- get rid of padding & sizing on body so
- header is at top
-*/
+/* get rid of padding & sizing on body so header is at top */
 body {
     margin: 0;
     padding: 0;
-}
-
-/* add some padding back to rest of page */
-main {
-    padding: 2rem;
-    max-width: 900px;
-    margin: auto;
 }
 
 /* navbar */
@@ -26,6 +16,7 @@ main {
     background-color: #234045;
     color: #CEC5BA;
     padding: 1rem;
+    position: relative;
 }
 
 /* logo */
@@ -34,7 +25,6 @@ main {
     align-items: center;
     justify-content: center;
     gap: 1rem;
-    margin-bottom: 1rem;
 }
 
 .logo-img {
@@ -49,7 +39,37 @@ main {
     color: #CEC5BA;
 }
 
-/* navigation list */
+/* Hide the checkbox */
+#menu-toggle {
+    display: none;
+}
+
+/* Hamburger Icon Styles */
+.hamburger {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    position: absolute;
+    top: 1.5rem;
+    right: 1rem;
+}
+
+.hamburger span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: #CEC5BA;
+    transition: 0.3s;
+}
+
+/* navigation list - HIDDEN by default on mobile */
+.navbar-links {
+    display: none;
+    width: 100%;
+    margin-top: 1rem;
+}
+
 .navbar-links ul {
     display: flex;
     flex-direction: column;
@@ -60,10 +80,12 @@ main {
     align-items: center;
 }
 
-/*  
- style all a tags in header 
- and then on hover
-*/
+/* When the checkbox is checked, SHOW the menu */
+#menu-toggle:checked~.navbar-links {
+    display: block;
+}
+
+/* style all a tags in header and on hover */
 .navbar a {
     color: #CEC5BA;
     text-decoration: none;
@@ -80,11 +102,8 @@ main {
     border-radius: 5px;
 }
 
-/* 
-media query for non-mobile nav bar
-min-width set to width of nav elements 
-such that no text wraps 
-*/
+
+/* media query for non-mobile nav bar (Tablet/Desktop) */
 @media screen and (min-width: 60em) {
     .navbar {
         flex-direction: row;
@@ -93,8 +112,19 @@ such that no text wraps
     }
 
     .logo {
-        margin-bottom: 0;
         justify-content: flex-start;
+    }
+
+    /* Hide the hamburger on desktop */
+    .hamburger {
+        display: none;
+    }
+
+    /* Force the menu to show on desktop */
+    .navbar-links {
+        display: block;
+        width: auto;
+        margin-top: 0;
     }
 
     .navbar-links ul {
