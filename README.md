@@ -20,7 +20,8 @@ The color scheme of this website is designed to be clean, professional, and easy
 *   **Avatar Image:** Created by [Avataaars](https://avataaars.io/)
 *   **Gallery Images:** Personal photos taken by Uzair Ahmed. 
 *   **Contact Form:** Powered by [Web3Forms](https://web3forms.com/)
-*   **Icons:** Font Awesome (if applicable)
+*   **Logo:** Created by Uzair Ahmed in Canva.
+*   **Blog Post Sources:** MDN Web Docs, W3Schools, and CSS-Tricks (linked directly in the blog article).
 
 ## License
 This project is open-source and available under the MIT License.

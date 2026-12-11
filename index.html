@@ -45,19 +45,19 @@
             <img src="images/logo.png" alt="My Logo" class="profile-pic">
 
             <p>
-                Hello! My name is Uzair Ahmed. I am an Interface Design &amp; Web Development major at RVCC. I enjoy
-                technology, web development, cars, photography, and learning new skills. I grew up loving how things
-                work, whether it was taking apart old electronics or building my first computer. That curiosity
-                naturally led me to web development, where I can combine my technical skills with creativity to build
-                functional and beautiful websites.
+                Hi! My name is Uzair Ahmed. I am currently studying Interface Design &amp; Web Development at RVCC.
+                Since childhood, I have always had an interest in how things work. I used to disassemble various
+                electronic devices to know what lies inside them. This led me to get interested in computers and coding
+                in general. It is amazing to create something and then see it in action on your own monitor after you
+                write some code and solve some coding problems.
             </p>
 
             <p>
-                Outside of coding, I spend a lot of my time researching cars and automotive technology. I love learning
-                about how engines work and keeping up with the latest EV innovations. Photography is another huge
-                passion of mine. I love capturing landscapes and cars, which you can see in my gallery below. After I
-                finish my degree at RVCC, I hope to transfer to a four-year university and eventually work as a
-                front-end developer or UI/UX designer.
+                In my free time, I research cars. I am a car guy who loves reading and watching anything related to
+                cars, such as new models, engines, and electric vehicles. I am also a passionate photographer. I really
+                enjoy going to places such as Bear Mountain to take some landscape photos. You will find a couple of
+                those photos in the gallery down below. After graduating from RVCC, I plan to transfer to a four-year
+                university to obtain a Bachelor's Degree and start my career as a Front-End Developer/UI/UX Designer.
             </p>
         </section>
 
@@ -65,16 +65,15 @@
             <h2>My Hobbies</h2>
 
             <ul>
-                <li><strong>Web Development:</strong> I love the challenge of solving coding problems and seeing a
-                    design come to life in the browser.</li>
-                <li><strong>Cars and Automotive Research:</strong> I am a huge car enthusiast and love learning about
-                    new automotive technology and classic cars.</li>
-                <li><strong>Photography:</strong> Capturing the perfect shot of a landscape or a car gives me a great
-                    creative outlet.</li>
-                <li><strong>Technology and AI:</strong> Following the rapid advancement of artificial intelligence is
-                    fascinating to me.</li>
-                <li><strong>Swimming:</strong> It is my favorite way to stay active and clear my mind after a long day
-                    of coding.</li>
+                <li><strong>Web Development:</strong> It is awesome to solve various coding problems and watch your
+                    design appear right before your eyes on the browser.</li>
+                <li><strong>Cars &amp; Automotive Research:</strong> Cars are my main hobby. I love researching
+                    everything that is connected to cars and automobiles in general.</li>
+                <li><strong>Photography:</strong> Taking a photo of a nice car or landscape allows me to have another
+                    hobby where I do not sit behind my screen.</li>
+                <li><strong>Technology &amp; Artificial Intelligence:</strong> I absolutely love the fact how quickly
+                    technology is evolving and how fast people invent new things.</li>
+                <li><strong>Swimming:</strong> I love to go swimming to relax after my classes at RVCC.</li>
             </ul>
         </section>
 
@@ -100,27 +99,63 @@
             </figure>
         </section>
 
-        <article>
-            <h2>The Adventures of Sherlock Holmes</h2>
+        <!-- Blog Article Section -->
+        <article id="blog-post">
+            <h2>Understanding CSS Animations</h2>
 
             <div id="lit">
                 <p>
-                    Sherlock Holmes is one of the most famous detectives in literature.
-                    Through careful observation and logical reasoning, Holmes solves
-                    mysteries that often seem impossible to others.
+                    However, before you delve into the code itself, it would be good to know what CSS animations are.
+                    Previously, if it was required to animate something on the page, then JavaScript was used. Today,
+                    the same effect can be obtained using CSS, which allows creating vivid and interesting websites that
+                    are at the same time convenient for users and fast to open.
                 </p>
 
                 <p>
-                    Accompanied by Dr. Watson, Holmes investigates unusual crimes,
-                    uncovers hidden clues, and reveals surprising truths. The stories
-                    continue to influence mystery and detective fiction today.
+                    To create a CSS animation, it will suffice to use two elements. The first one is called
+                    <code>@keyframes</code> and it describes all changes during the animation for the browser. For
+                    example, you may ask a browser to stretch an element. The second thing you need is
+                    <code>animation</code> property. It is added to the HTML element, and it determines how the browser
+                    should animate the element: using which keyframes and during how much time.
                 </p>
 
                 <p>
-                    The adventures are known for clever plots, memorable characters,
-                    and detailed investigations that challenge readers to solve the
-                    mystery alongside Holmes.
+                    Moreover, there are numerous options that allow you to control an animation.
+                    <code>Animation-duration</code> allows setting the duration of an animation. If you want an
+                    animation to repeat infinitely, then you should assign <code>animation-iteration-count</code> an
+                    infinite value. Also, with the help of <code>animation-direction</code> you can specify how an
+                    animation should be played. With the help of the above properties you can control animations easily.
                 </p>
+
+                <!-- Visual Example -->
+                <div class="animation-demo-container">
+                    <div class="animated-box"></div>
+                    <p class="demo-text">Hover over the box above to see a CSS animation in action!</p>
+                </div>
+
+                <p>
+                    CSS animations are usually applied when a hover effect is needed. If you want something to be
+                    enlarged or to change its color when hovered, then you may apply an animation. This is very useful
+                    since it shows that this element is clickable. Moreover, animations are helpful when you need to
+                    display the state of the page when it is being loaded.
+                </p>
+
+                <p>
+                    It is important to be moderate in using animations. Since if everything starts moving, spinning and
+                    flashing, then this can provoke headaches among users. However, it does not mean that animations
+                    should not be used in any case. For example, if you apply smooth fade-in or even just a little
+                    bounce, then the site will look much more attractive.
+                </p>
+
+                <h3>Sources</h3>
+                <ul class="sources-list">
+                    <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_animations/Using_CSS_animations"
+                            target="_blank">MDN Web Docs: Using CSS Animations</a></li>
+                    <li><a href="https://www.w3schools.com/css/css3_animations.asp" target="_blank">W3Schools: CSS
+                            Animations</a></li>
+                    <li><a href="https://css-tricks.com/almanac/properties/a/animation/" target="_blank">CSS-Tricks:
+                            Animation Property Guide</a></li>
+                </ul>
             </div>
         </article>
 
